@@ -2,11 +2,19 @@
 
 A four-dashboard analysis of 2,551 NBA players, looking at player profiles, performance, efficiency and career production.
 
-## Dashboards
-- Players Overview
-- Player Performance
-- Efficiency & Impact
-- Career Totals (seasons in this dataset only)
+## Dashboard preview
+
+### Overview
+![Overview](Screenshot%202026-12-21%20105242.png)
+
+### Performance
+![Performance](Screenshot%202026-12-21%20105420.png)
+
+### Efficiency & Impact
+![Efficiency](Screenshot%202026-12-21%20105503.png)
+
+### All-Time
+![All-Time](Screenshot%202026-12-21%20105521.png)
 
 ## Tools
 Power BI
